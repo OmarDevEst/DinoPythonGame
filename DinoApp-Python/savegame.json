@@ -1,0 +1,19 @@
+{
+    "total_coins": 1,
+    "worlds": {
+        "mundo_1": {
+            "completed": false,
+            "coins_collected": [
+                2
+            ],
+            "enemies_defeated": [],
+            "coins_bank": 1,
+            "losses": 4,
+            "expanded": false,
+            "player_pos": [
+                2512,
+                797
+            ]
+        }
+    }
+}

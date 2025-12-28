@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "coins": 0,
+      "comments": [],
+      "comprehension": 0.0,
+      "currentAccesories": [
+        "superior",
+        "inferior"
+      ],
+      "currentLevel": "1.0",
+      "email": "edward@gmail.com",
+      "fluency": 0.0,
+      "glossary": [],
+      "id": "9dc9d825-e5f5-457d-bbc1-4d8d9e6b465a",
+      "idGroup": "123456789",
+      "labels": [],
+      "name": "Edward Reyes",
+      "passwordHash": "ac8b0250fbda963d0b30561660645454$fd497f1b76ee5b5355dbde0279aac7cdf299595432eb936b0047269692e528aa"
+    },
+    {
+      "coins": 0,
+      "comments": [],
+      "comprehension": 0.0,
+      "currentAccesories": [
+        "superior",
+        "inferior"
+      ],
+      "currentLevel": "1.0",
+      "email": "omar@gmail.com",
+      "fluency": 0.0,
+      "glossary": [],
+      "id": "1f095290-0eac-4ea0-8f9e-288a6843f4f2",
+      "idGroup": "123456789",
+      "labels": [],
+      "name": "omar",
+      "passwordHash": "0051ecbe61f6350cbdab582e9e16951b$0db59fd2c4506d06239653889f7031084b4b42ad0e76c1554830a2790674c620"
+    },
+    {
+      "coins": 0,
+      "comments": [],
+      "comprehension": 0.0,
+      "currentAccesories": [
+        "superior",
+        "inferior"
+      ],
+      "currentLevel": "1.0",
+      "email": "omar@gamil.com",
+      "fluency": 0.0,
+      "glossary": [],
+      "id": "2faad682-46e6-4639-bb30-bc39717116ff",
+      "idGroup": "123456789",
+      "labels": [],
+      "name": "omar@gmail.com",
+      "passwordHash": "1624541473429e1f07f7c80bf0dfeaed$275b9f0a8971a48d5a86c298d69a40b31b9ab1aa54af65981d4a3ab5b7494b50"
+    },
+    {
+      "coins": 0,
+      "comments": [],
+      "comprehension": 0.0,
+      "currentAccesories": [
+        "superior",
+        "inferior"
+      ],
+      "currentLevel": "1.0",
+      "email": "omar@gmai.com",
+      "fluency": 0.0,
+      "glossary": [],
+      "id": "a5f2102d-6660-46d8-ab4d-b63b53715c68",
+      "idGroup": "123456789",
+      "labels": [],
+      "name": "OMAR GUTIERREZ",
+      "passwordHash": "0e546c12a8280a1427641294382d8fa4$8ead9dd418f31656ec73bb0d6d312a84f6f5c626c5d3f06a2602f27276bd2b1b"
+    }
+  ],
+  "session": {
+    "current_user_id": "a5f2102d-6660-46d8-ab4d-b63b53715c68"
+  }
+}
